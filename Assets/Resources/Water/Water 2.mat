@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8852456719920174209
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water 2
+  m_Shader: {fileID: -6465566751694194690, guid: d5c3b3fe027063d40b08c32e60979849, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 3000
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_8093be80f3384feda0a773211b9902a9:
+        m_Texture: {fileID: 2800000, guid: 22a19c688af57184e97feed710f272bc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_84152efcb75142e596ce85c790ff2f39:
+        m_Texture: {fileID: 2800000, guid: 30987f9e57ca286478f0b64dec3403f2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_fc9d974070604a0ea10d9a209def516d:
+        m_Texture: {fileID: 2800000, guid: 9fd82adc134a43644a837525685c1fe1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Vector1_0b54e8440fba4ca79576985d3012fff4: 1
+    - Vector1_32ce033015ae4e4e9f8799a4d13a13f0: 1.45
+    - Vector1_3452b9a3b6fd4e3fb68d04e0ccd55d1f: 1
+    - Vector1_3a056406739b4c65b061052766f95c68: 0.14
+    - Vector1_44096dc5cfb44c4388195a47cb47e061: 12.62
+    - Vector1_53c3cf44b0fa4c54a3f44d669f98d684: 0.05
+    - Vector1_549ba8009d9b4d52afb7b5fd5463f190: 0.07
+    - Vector1_5ae3496044ab4c90a7cb4a983a3a45a4: 0.1
+    - Vector1_68728a8e9f9a48639a9bd1b503b4a292: 0.13
+    - Vector1_6d7746562d0d43c68c160cf4764c4fc9: 10
+    - Vector1_7e7f1c801c7d4660a55f87fb4404ec7b: 0.54
+    - Vector1_95f2605a1ca74004a53547f48b995bc1: 0.1
+    - Vector1_bf06b849c0bf441a8ded7f5c27c3097f: 0.25
+    - Vector1_d85ef64be5ed412e972593afe663e475: 0
+    - Vector1_dd43702156eb4f87aa0f632fe7eef6df: 0.828
+    - Vector1_e2f53fae1eda495d808146676d6c950f: 0.1
+    - Vector1_eb5c2bd0aa4c4be69d005a400e51edaf: 0.1
+    - Vector1_f5bb9d12c300453cb388a05fc42d63cc: 0.001
+    - _QueueControl: 1
+    - _QueueOffset: 0
+    - _XRMotionVectorsPass: 1
+    m_Colors:
+    - Color_07f91eba70b34702bb2917980f385f8f: {r: 0.12549019, g: 0.484087, b: 0.54901963, a: 1}
+    - Color_6c5aad43ef824315b935646d84acb8fb: {r: 1.4548556, g: 1.8926678, b: 1.9157104, a: 0}
+    - Color_82c68091443e493ab937c1ff24f459ab: {r: 0.6255987, g: 0.717835, b: 0.7264151, a: 0}
+    - Color_a93ce7fc08ce4320aeec4cf514067ef4: {r: 0.32968497, g: 0.46761745, b: 0.6320754, a: 0}
+    - Vector4_53f60360df3b451eaaee3798d498abfd: {r: 2.85, g: 0.31, b: 1.05, a: -1.08}
+    - Vector4_609a80a2354f4009a1948b1ac05a3867: {r: 35, g: 35, b: 0.125, a: 0.25}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
